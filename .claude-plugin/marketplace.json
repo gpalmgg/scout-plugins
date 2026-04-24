@@ -1,0 +1,18 @@
+{
+  "name": "scout-plugins",
+  "owner": {
+    "name": "Gustaf Palm",
+    "url": "https://github.com/gpalmgg"
+  },
+  "description": "Research intelligence plugins for Claude Cowork and Claude Code — portable methodology + tooling.",
+  "plugins": [
+    {
+      "name": "scout",
+      "source": "./scout",
+      "description": "Portable research intelligence — URL/target/briefing analysis with validation-first methodology",
+      "version": "0.1.0",
+      "category": "research",
+      "tags": ["research", "osint", "intelligence", "verification", "scout"]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "scout",
+  "version": "0.1.0",
+  "description": "Portable research intelligence for Claude Cowork — WHAT / SO WHAT / NOW WHAT analysis on URLs, named targets, or uploaded documents. Includes the research-methodology layer (validation-first workflow, 4-axis corroboration, longitudinal source credibility, bias self-checklist).",
+  "author": {
+    "name": "Gustaf Palm",
+    "email": "gustaf@islands-of-coherence.com",
+    "url": "https://github.com/gpalmgg"
+  },
+  "homepage": "https://github.com/gpalmgg/scout-plugins",
+  "repository": "https://github.com/gpalmgg/scout-plugins",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "osint",
+    "intelligence",
+    "verification",
+    "scout",
+    "methodology"
+  ]
+}
